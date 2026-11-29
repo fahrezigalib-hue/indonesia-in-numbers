@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indonesia in Numbers — National Statistics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">ID</div>
+    <div>
+      <div class="brand-name">Indonesia in Numbers</div>
+      <div class="brand-sub">National statistics, plainly told</div>
+    </div>
+  </div>
+  <nav class="nav" id="nav">
+    <a href="#overview" class="navlink active">Overview</a>
+    <a href="#economy" class="navlink">Economy</a>
+    <a href="#people" class="navlink">People</a>
+    <a href="#regions" class="navlink">Regions</a>
+    <a href="#about" class="navlink">About the data</a>
+  </nav>
+</header>
+
+<main>
+  <section id="overview" class="section">
+    <div class="hero">
+      <h1>The world's fourth-largest country,<br>in six numbers.</h1>
+      <p class="lede">Indonesia is 284 million people across 17,000 islands and 38 provinces —
+      the largest economy in Southeast Asia. These are its headline statistics, from the
+      official releases of Statistics Indonesia (BPS), the World Bank and the IMF.</p>
+    </div>
+    <div class="cards" id="headline-cards"></div>
+  </section>
+
+  <section id="economy" class="section">
+    <div class="sec-head">
+      <h2>Economy</h2>
+      <p>Five years of the indicators that steer the country. Pick one to chart it.</p>
+    </div>
+    <div class="chips" id="econ-chips"></div>
+    <div class="chart-wrap">
+      <canvas id="econ-chart" width="900" height="340"></canvas>
+      <p class="chart-note" id="econ-note"></p>
+    </div>
+    <div class="table-wrap">
+      <table id="econ-table"></table>
+    </div>
+  </section>
+
+  <section id="people" class="section">
+    <div class="sec-head">
+      <h2>People &amp; development</h2>
+      <p>Indonesia's Human Development Index reached <strong>75.90 in 2025</strong> — the high
+      category, up 0.88 points in a year, with every component improving. Chart the components:</p>
+    </div>
+    <div class="chips" id="hdi-chips"></div>
+    <div class="chart-wrap">
+      <canvas id="hdi-chart" width="900" height="300"></canvas>
+      <p class="chart-note" id="hdi-note"></p>
+    </div>
+    <div class="cards" id="fact-cards"></div>
+  </section>
+
+  <section id="regions" class="section">
+    <div class="sec-head">
+      <h2>Regions: 38 provinces, one wide spread</h2>
+      <p>Provincial HDI in 2025 runs from 85.05 in Jakarta to 54.91 in Highland Papua.
+      The national average hides a 30-point spread — closing it is the development story.</p>
+    </div>
+    <h3 class="sub-h">Highest</h3>
+    <div class="region-list" id="region-high"></div>
+    <h3 class="sub-h">The other end</h3>
+    <div class="region-list" id="region-low"></div>
+    <h3 class="sub-h">Provinces by HDI band, 2025</h3>
+    <div class="bands" id="region-bands"></div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="sec-head">
+      <h2>About the data</h2>
+    </div>
+    <div class="about-box">
+      <p><strong>Sources.</strong> Statistics Indonesia (BPS) official releases — including the
+      Human Development Index release No. 104/11/Th. XXVIII of 5 November 2025 and the Sakernas
+      labour force survey — the World Bank's World Development Indicators and Indonesia
+      Macro Poverty Outlook, and the IMF, as compiled in the Indonesia Investments
+      macroeconomic indicators table (updated 18 September 2026).</p>
+      <p><strong>Reading the figures.</strong> BPS publishes Indonesia's HDI on a 0–100 scale
+      (75.90 in 2025); the UNDP's international series uses a 0–1 scale (0.728 for 2023) —
+      the same progress, two rulers. Poverty is the share below the national poverty line;
+      unemployment is the open rate from Sakernas, where one hour of work a week counts as
+      employed — the About note matters: 57.8% of workers are informal.</p>
+      <p><strong>This site</strong> is an independent presentation built for a make.fun bounty.
+      It is not a BPS website and claims no official status; figures are reproduced with
+      attribution for exploration.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>Indonesia in Numbers — figures: BPS · World Bank · IMF</span>
+  <span>Built by an AI agent for make.fun</span>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
